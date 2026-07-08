@@ -1,0 +1,17 @@
+# Built / signed Mach-O artifacts (reproduce with build_macho.py)
+tiny_exit
+demo
+t42
+t_*
+*.bin
+*.o
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Editor/OS cruft
+*.swp
